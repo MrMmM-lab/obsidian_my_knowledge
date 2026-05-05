@@ -21,5 +21,6 @@ Welcome to the Machine Learning project. This note serves as a central hub for a
 - Pandas / NumPy
 
 ## 📝 Ongoing Tasks / Study Plan
+- [[Setup Guide]] (Complete prerequisites first!)
 - [ ] Define first study goal
 - [ ] Gather initial dataset
